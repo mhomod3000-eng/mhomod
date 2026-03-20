@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>معرض الصور - النظام المتكامل</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+            <link rel="stylesheet" href="style.css">
+            </head>
+            <body class="theme-dark min-h-screen">
+
+            <div id="loginScreen" class="flex items-center justify-center min-h-screen">
+              <div class="glass p-10 rounded-3xl shadow-2xl max-w-md w-full text-center border border-white/20">
+                  <h1 class="text-4xl font-bold mb-2">معرض الصور</h1>
+                      <p class="text-xl text-white/70 mb-8">نظام الحسابات المتكامل</p>
+                          <input id="loginUsername" type="text" placeholder="معرف الدخول" class="w-full p-5 rounded-2xl bg-white/10 border border-white/30 mb-4 text-white placeholder:text-white/60">
+                              <input id="loginPassword" type="password" placeholder="الرمز" class="w-full p-5 rounded-2xl bg-white/10 border border-white/30 mb-8 text-white placeholder:text-white/60">
+                                  <button onclick="login()" class="w-full bg-white text-zinc-900 py-5 rounded-2xl font-bold text-xl hover:bg-amber-400 transition">تسجيل الدخول</button>
+                                    </div>
+                                    </div>
+
+                                    <div id="mainApp" class="hidden flex h-screen">
+
+                                      <div class="w-72 sidebar p-6 flex flex-col h-full z-10">
+                                          <div class="flex items-center gap-3 mb-10">
+                                                <i class="fa-solid fa-images text-4xl text-amber-400"></i>
+                                                      <div>
+                                                              <h1 class="text-3xl font-bold">معرض الصور</h1>
+                                                                      <p class="text-xs text-white/50">الإصدار النهائي</p>
+                                                                            </div>
+                                                                                </div>
+
+                                                                                    <nav class="flex-1 space-y-2 overflow-y-auto">
+                                                                                          <a onclick="showTab(0)" class="sidebar-link flex items-center gap-4 px-6 py-4 rounded-2xl text-lg font-medium cursor-pointer" id="nav0"><i class="fa-solid fa-house w-6"></i> المعرض</a>
+                                                                                                <a onclick="showTab(1)" class="sidebar-link flex items-center gap-4 px-6 py-4 rounded-2xl text-lg font-medium cursor-pointer" id="nav1"><i class="fa-solid fa-upload w-6"></i> رفع صورة</a>
+                                                                                                      <a onclick="showTab(2)" class="sidebar-link flex items-center gap-4 px-6 py-4 rounded-2xl text-lg font-medium cursor-pointer" id="nav2"><i class="fa-solid fa-users w-6"></i> إضافة أشخاص</a>
+                                                                                                            <a onclick="showTab(3)" class="sidebar-link flex items-center gap-4 px-6 py-4 rounded-2xl text-lg font-medium cursor-pointer hidden" id="nav3"><i class="fa-solid fa-user-shield w-6"></i> إدارة المستخدمين</a>
+                                                                                                                  <a onclick="showTab(4)" class="sidebar-link flex items-center gap-4 px-6 py-4 rounded-2xl text-lg font-medium cursor-pointer" id="nav4"><i class="fa-solid fa-gear w-6"></i> الإعدادات</a>
+                                                                                                                      </nav>
+
+                                                                                                                          <div class="mt-auto pt-6 border-t border-white/10">
+                                                                                                                                <button onclick="logout()" class="w-full flex items-center gap-3 text-red-400 hover:text-red-300 hover:bg-red-400/10 p-3 rounded-xl cursor-pointer transition">
+                                                                                                                                        <i class="fa-solid fa-right-from-bracket"></i>
+                                                                                                                                                <span class="font-bold">تسجيل الخروج</span>
+                                                                                                                                                      </button>
+                                                                                                                                                          </div>
+                                                                                                                                                            </div>
+
+                                                                                                                                                              <div class="flex-1 p-8 overflow-auto relative" id="contentArea">
+                                                                                                                                                                  </div>
+                                                                                                                                                                  </div>
+
+                                                                                                                                                                  <script src="script.js"></script>
+                                                                                                                                                                  </body>
+                                                                                                                                                                  </html>
+                                                                                                                                                                  

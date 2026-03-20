@@ -1,0 +1,93 @@
+:root {
+      --accent: 45 93% 47%;           
+        --accent-dark: 38 92% 50%;
+        }
+
+        .theme-dark {
+          --bg: 222 47% 11%;
+            --card: 215 32% 17%;
+              --text: 210 40% 98%;
+                --text-muted: 215 20% 65%;
+                  --border: 215 32% 30%;
+                  }
+
+                  .theme-light {
+                    --bg: 210 20% 98%;
+                      --card: 0 0% 100%;
+                        --text: 222 47% 11%;
+                          --text-muted: 215 16% 47%;
+                            --border: 214 32% 91%;
+                            }
+
+                            .theme-ocean {
+                              --bg: 199 89% 24%;
+                                --card: 195 64% 24%;
+                                  --text: 204 100% 94%;
+                                    --text-muted: 213 94% 68%;
+                                      --border: 191 82% 31%;
+                                      }
+
+                                      .theme-sunset {
+                                        --bg: 13 81% 14%;
+                                          --card: 22 78% 26%;
+                                            --text: 60 89% 95%;
+                                              --text-muted: 50 98% 64%;
+                                                --border: 32 91% 37%;
+                                                }
+
+                                                body {
+                                                  background: hsl(var(--bg));
+                                                    color: hsl(var(--text));
+                                                      transition: background-color 0.4s ease, color 0.4s ease;
+                                                        font-family: system-ui, -apple-system, sans-serif;
+                                                          margin: 0;
+                                                            min-height: 100vh;
+                                                            }
+
+                                                            .glass {
+                                                              background: rgba(255,255,255,0.08);
+                                                                backdrop-filter: blur(16px);
+                                                                  -webkit-backdrop-filter: blur(16px);
+                                                                    border: 1px solid hsl(var(--border));
+                                                                      border-radius: 1.5rem;
+                                                                      }
+
+                                                                      .sidebar {
+                                                                        background: hsl(var(--card));
+                                                                          border-left: 1px solid hsl(var(--border));
+                                                                          }
+
+                                                                          .sidebar-link {
+                                                                            transition: all 0.25s ease;
+                                                                            }
+
+                                                                            .sidebar-link:hover,
+                                                                            .sidebar-link.active {
+                                                                              background: rgba(255,255,255,0.1);
+                                                                                transform: translateX(-6px);
+                                                                                }
+
+                                                                                .photo-card {
+                                                                                  transition: all 0.3s ease;
+                                                                                    background: hsl(var(--card));
+                                                                                      border-radius: 1.5rem;
+                                                                                        overflow: hidden;
+                                                                                          box-shadow: 0 10px 25px -5px rgba(0,0,0,0.2);
+                                                                                            border: 1px solid hsl(var(--border));
+                                                                                            }
+
+                                                                                            .photo-card:hover {
+                                                                                              transform: translateY(-6px);
+                                                                                                box-shadow: 0 20px 35px -10px rgba(0,0,0,0.3);
+                                                                                                }
+
+                                                                                                .btn-primary {
+                                                                                                  background: hsl(var(--accent));
+                                                                                                    color: hsl(0 0% 10%);
+                                                                                                      transition: background 0.3s;
+                                                                                                      }
+
+                                                                                                      .btn-primary:hover {
+                                                                                                        background: hsl(var(--accent-dark));
+                                                                                                        }
+
